@@ -7,6 +7,7 @@ Requirements
 ------------
 In order to build st you need the Xlib header files.
 
+This is a fork of http://git.suckless.org/dwm patched for my needs
 
 Installation
 ------------
