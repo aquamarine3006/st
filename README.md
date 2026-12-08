@@ -1,35 +1,35 @@
-st - simple terminal
---------------------
+# st
+
 st is a simple terminal emulator for X which sucks less.
 
+## Status
 
-Requirements
-------------
-In order to build st you need the Xlib header files.
+Maintained.
 
-This is a fork of http://git.suckless.org/dwm patched for my needs
+## Requirements
 
-Installation
-------------
-Edit config.mk to match your local setup (st is installed into
-the /usr/local namespace by default).
+* Xlib header files
+* pkg-config
+* fontconfig
+* freetype2
 
-Afterwards enter the following command to build and install st (if
-necessary as root):
+## Build
+
+Edit `config.mk` to match your local setup, then:
 
     make clean install
 
+## Run
 
-Running st
-----------
-If you did not install st with make clean install, you must compile
-the st terminfo entry with the following command:
+    st
 
-    tic -sx st.info
+## Layout
 
-See the man page for additional details.
+* `st.c`, `st.h`: Core terminal logic
+* `x.c`, `win.h`: X11 and window management logic
+* `Makefile`, `config.mk`: Build configuration
+* `st.1`: Manual page
 
-Credits
--------
-Based on Aurélien APTEL <aurelien dot aptel at gmail dot com> bt source code.
+## License
 
+MIT/X Consortium License.
