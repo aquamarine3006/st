@@ -8,20 +8,25 @@ Maintained.
 
 ## Requirements
 
-* Xlib header files
-* pkg-config
-* fontconfig
-* freetype2
+In order to build st you need the Xlib header files, pkg-config, fontconfig, and freetype2.
+
+This is a fork of http://git.suckless.org/dwm patched for my needs.
 
 ## Build
 
-Edit `config.mk` to match your local setup, then:
+Edit `config.mk` to match your local setup (st is installed into the /usr/local namespace by default).
+
+Afterwards enter the following command to build and install st (if necessary as root):
 
     make clean install
 
 ## Run
 
-    st
+If you did not install st with make clean install, you must compile the st terminfo entry with the following command:
+
+    tic -sx st.info
+
+See the man page for additional details.
 
 ## Layout
 
@@ -33,3 +38,7 @@ Edit `config.mk` to match your local setup, then:
 ## License
 
 MIT/X Consortium License.
+
+## Credits
+
+Based on Aurélien APTEL <aurelien dot aptel at gmail dot com> bt source code.
