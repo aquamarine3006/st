@@ -12,6 +12,12 @@ In order to build st you need the Xlib header files, pkg-config, fontconfig, and
 
 This is a fork of http://git.suckless.org/dwm patched for my needs.
 
+## Patches
+
+* `st-drag-n-drop-0.9.2.diff`
+* `st-expected-anysize-0.9.diff`
+* `st-scrollback-0.9.2.diff`
+
 ## Build
 
 Edit `config.mk` to match your local setup (st is installed into the /usr/local namespace by default).
